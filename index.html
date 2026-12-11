@@ -28,7 +28,9 @@
 
       body {
         margin: 0;
-        background: var(--ink);
+        background:
+          radial-gradient(circle at 78% 10%, rgba(215, 143, 158, .08), transparent 24%),
+          var(--ink);
         color: var(--cream);
         font-family: var(--sans);
         line-height: 1.65;
@@ -140,10 +142,13 @@
         right: -14%;
         width: min(68vw, 780px);
         aspect-ratio: 1;
-        border: 1px solid rgba(215, 143, 158, .14);
+        border: 1px solid rgba(215, 143, 158, .24);
         border-radius: 50%;
         content: "";
-        box-shadow: 0 0 0 58px rgba(215, 143, 158, .025), 0 0 0 116px rgba(215, 143, 158, .02);
+        box-shadow:
+          0 0 80px rgba(215, 143, 158, .09),
+          0 0 0 58px rgba(215, 143, 158, .035),
+          0 0 0 116px rgba(215, 143, 158, .025);
         pointer-events: none;
       }
 
@@ -379,6 +384,79 @@
 
       .step p { margin: 0; color: var(--muted); font-size: .85rem; }
 
+      .location {
+        overflow: hidden;
+        border-block: 1px solid var(--line);
+        background:
+          linear-gradient(100deg, rgba(215, 143, 158, .13), transparent 44%),
+          #171317;
+      }
+
+      .location-panel {
+        position: relative;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        min-height: 430px;
+        align-items: center;
+        gap: 70px;
+        padding-block: 76px;
+      }
+
+      .location-panel::after {
+        position: absolute;
+        right: -70px;
+        width: 430px;
+        aspect-ratio: 1;
+        border: 1px solid rgba(217, 183, 132, .19);
+        border-radius: 50%;
+        box-shadow:
+          0 0 0 44px rgba(215, 143, 158, .04),
+          0 0 0 88px rgba(215, 143, 158, .025);
+        content: "";
+        pointer-events: none;
+      }
+
+      .location-copy,
+      .location-card { position: relative; z-index: 1; }
+
+      .location-copy h2 { max-width: 560px; }
+      .location-copy p { max-width: 520px; margin: 20px 0 0; color: var(--muted); }
+
+      .location-card {
+        display: grid;
+        min-height: 250px;
+        align-content: center;
+        padding: 42px;
+        border: 1px solid rgba(217, 183, 132, .38);
+        background:
+          radial-gradient(circle at 80% 15%, rgba(215, 143, 158, .18), transparent 35%),
+          rgba(33, 27, 33, .88);
+        box-shadow: 0 28px 70px rgba(0, 0, 0, .32);
+      }
+
+      .location-card .location-label {
+        margin-bottom: 14px;
+        color: var(--rose);
+        font-size: .72rem;
+        font-weight: 700;
+        letter-spacing: .19em;
+        text-transform: uppercase;
+      }
+
+      .location-card strong {
+        font-family: var(--serif);
+        font-size: clamp(2.2rem, 4vw, 3.5rem);
+        font-weight: 400;
+        letter-spacing: -.035em;
+        line-height: 1.05;
+      }
+
+      .location-card p {
+        margin: 18px 0 0;
+        color: var(--muted);
+        font-size: .87rem;
+      }
+
       .contact {
         padding-block: 90px;
         background:
@@ -491,6 +569,9 @@
         .card-number { margin-bottom: 18px; }
         .approach-grid { grid-template-columns: 1fr; gap: 28px; }
         .steps { grid-template-columns: 1fr; gap: 20px; }
+        .location-panel { grid-template-columns: 1fr; gap: 32px; padding-block: 68px; }
+        .location-panel::after { right: -230px; bottom: -190px; }
+        .location-card { min-height: 0; padding: 32px 26px; }
         .contact { padding-block: 72px; }
         .contact-panel { align-items: start; flex-direction: column; }
       }
@@ -539,6 +620,7 @@
         <div class="nav-links" id="nav-links">
           <a href="#esperienze">Esperienze</a>
           <a href="#approccio">Il mio approccio</a>
+          <a href="#location">Dove sono</a>
           <a class="nav-cta" href="#contatti">Contatti</a>
         </div>
       </nav>
@@ -621,6 +703,21 @@
             <div class="step"><strong>01 — Ci conosciamo</strong><p>Un primo scambio riservato per capire cosa cerchi e rispondere alle tue domande.</p></div>
             <div class="step"><strong>02 — Concordiamo</strong><p>Definiamo insieme limiti, desideri, modalità e ogni dettaglio dell'incontro.</p></div>
             <div class="step"><strong>03 — Ci incontriamo</strong><p>Solo con consenso reciproco, rispetto e possibilità di fermarsi in ogni momento.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="location" id="location">
+        <div class="location-panel wrap">
+          <div class="location-copy">
+            <p class="eyebrow">La location</p>
+            <h2>Piacenza,<br><em>zona Pontenure.</em></h2>
+            <p>Un ambiente privato, curato e riservato, pensato per vivere l’incontro con calma, discrezione e totale attenzione ai tuoi confini.</p>
+          </div>
+          <div class="location-card">
+            <span class="location-label">Su appuntamento</span>
+            <strong>La posizione esatta<br>si concorda prima.</strong>
+            <p>Riceverai tutti i dettagli in modo riservato dopo il primo contatto e la definizione dell’incontro.</p>
           </div>
         </div>
       </section>
