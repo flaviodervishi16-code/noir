@@ -2,11 +2,13 @@
   <title id="title">Ruoli</title>
   <desc id="desc">Due maschere stilizzate rappresentano l'immaginario condiviso.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#211b21"/><stop offset="1" stop-color="#35262d"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171317"/><stop offset=".55" stop-color="#37232d"/><stop offset="1" stop-color="#24171e"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0a4b4"/><stop offset="1" stop-color="#d9b784"/></linearGradient>
   </defs>
   <rect width="640" height="400" fill="url(#bg)"/>
-  <path d="M87 248c0-99 55-164 138-164 39 0 70 15 95 45-23 31-35 70-35 119 0 42 9 75 27 101-76 20-156-16-225-101Z" fill="#171317" stroke="#d78f9e" stroke-width="3"/>
-  <path d="M553 248c0-99-55-164-138-164-39 0-70 15-95 45 23 31 35 70 35 119 0 42-9 75-27 101 76 20 156-16 225-101Z" fill="#171317" stroke="#d9b784" stroke-width="3"/>
-  <path d="M142 177c25-19 53-19 80 0m196 0c25-19 53-19 80 0" fill="none" stroke="#f3ece4" stroke-opacity=".7" stroke-width="7" stroke-linecap="round"/>
-  <path d="M210 260c31 20 62 20 93 0m27 0c31 20 62 20 93 0" fill="none" stroke="#d78f9e" stroke-width="3" stroke-linecap="round"/>
+  <path d="M72 252c0-109 61-179 153-179 43 0 76 17 95 48-24 34-36 76-36 127 0 44 9 79 29 101-84 22-169-19-241-97Z" fill="#171317" stroke="url(#edge)" stroke-width="3"/>
+  <path d="M568 252c0-109-61-179-153-179-43 0-76 17-95 48 24 34 36 76 36 127 0 44-9 79-29 101 84 22 169-19 241-97Z" fill="#171317" stroke="url(#edge)" stroke-width="3"/>
+  <path d="M126 174c29-22 60-22 92 0m204 0c29-22 60-22 92 0" fill="none" stroke="#f3ece4" stroke-opacity=".82" stroke-width="8" stroke-linecap="round"/>
+  <path d="M195 266c36 24 74 24 112 0m26 0c36 24 74 24 112 0" fill="none" stroke="#d78f9e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M288 218c10 8 21 8 32 0m0 0c10 8 21 8 32 0" fill="none" stroke="#d9b784" stroke-width="3" stroke-linecap="round"/>
 </svg>

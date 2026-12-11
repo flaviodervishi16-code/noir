@@ -2,12 +2,14 @@
   <title id="title">Dinamiche</title>
   <desc id="desc">Due forme intrecciate rappresentano equilibrio e consenso.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#33272e"/><stop offset="1" stop-color="#171317"/></linearGradient>
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d78f9e"/><stop offset="1" stop-color="#d9b784"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4b2937"/><stop offset=".55" stop-color="#21171d"/><stop offset="1" stop-color="#120d11"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0a4b4"/><stop offset=".55" stop-color="#d78f9e"/><stop offset="1" stop-color="#d9b784"/></linearGradient>
   </defs>
   <rect width="640" height="400" fill="url(#bg)"/>
-  <circle cx="320" cy="200" r="138" fill="none" stroke="#d9b784" stroke-opacity=".13" stroke-width="2"/>
-  <path d="M180 232c56-122 142-122 280-30" fill="none" stroke="url(#line)" stroke-width="26" stroke-linecap="round"/>
-  <path d="M460 232c-56-122-142-122-280-30" fill="none" stroke="#f3ece4" stroke-opacity=".26" stroke-width="26" stroke-linecap="round"/>
-  <circle cx="320" cy="200" r="25" fill="#d9b784"/>
+  <circle cx="320" cy="200" r="150" fill="none" stroke="#d9b784" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M166 246c68-143 158-143 308-31" fill="none" stroke="url(#line)" stroke-width="30" stroke-linecap="round"/>
+  <path d="M474 246c-68-143-158-143-308-31" fill="none" stroke="#f3ece4" stroke-opacity=".34" stroke-width="30" stroke-linecap="round"/>
+  <path d="M250 157c30 23 110 23 140 0" fill="none" stroke="#ffe1ad" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="320" cy="200" r="28" fill="#d9b784"/>
+  <circle cx="320" cy="200" r="10" fill="#fff3df"/>
 </svg>
