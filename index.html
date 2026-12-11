@@ -271,6 +271,50 @@
 
       .principle span:first-child { color: var(--gold); font-size: 1rem; }
 
+      .visual-story {
+        display: grid;
+        grid-template-columns: minmax(0, 1.15fr) minmax(280px, .85fr);
+        align-items: center;
+        gap: 64px;
+        padding-block: 108px;
+      }
+
+      .visual-story-image {
+        position: relative;
+        overflow: hidden;
+        border: 1px solid rgba(217, 183, 132, .34);
+        background: var(--panel);
+        box-shadow: 0 32px 80px rgba(0, 0, 0, .42);
+      }
+
+      .visual-story-image::after {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(135deg, rgba(23, 19, 23, .08), rgba(215, 143, 158, .12));
+        content: "";
+        pointer-events: none;
+      }
+
+      .visual-story-image img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 880 / 668;
+        object-fit: cover;
+        transition: transform .7s ease, filter .7s ease;
+      }
+
+      .visual-story-image:hover img {
+        transform: scale(1.025);
+        filter: saturate(1.08) contrast(1.03);
+      }
+
+      .visual-story-copy h2 { max-width: 500px; }
+
+      .visual-story-copy > p:not(.eyebrow) {
+        margin: 22px 0 0;
+        color: var(--muted);
+      }
+
       .section { padding-block: 108px; }
 
       .section-heading {
@@ -564,6 +608,8 @@
         .hero-art { order: -1; }
         .hero-art img { width: min(90vw, 500px); }
         .principles-inner { grid-template-columns: 1fr; gap: 14px; padding-block: 22px; }
+        .visual-story { grid-template-columns: 1fr; gap: 34px; padding-block: 76px; }
+        .visual-story-copy { order: -1; }
         .section { padding-block: 76px; }
         .section-heading { grid-template-columns: 1fr; gap: 18px; margin-bottom: 30px; }
         .section-intro { justify-self: start; }
@@ -652,6 +698,17 @@
           <div class="principle"><span aria-hidden="true">✳</span><span>Consenso esplicito e continuativo</span></div>
           <div class="principle"><span aria-hidden="true">✳</span><span>Confini e aspettative condivisi</span></div>
           <div class="principle"><span aria-hidden="true">✳</span><span>Riservatezza e rispetto reciproco</span></div>
+        </div>
+      </section>
+
+      <section class="visual-story wrap" aria-labelledby="visual-story-title">
+        <div class="visual-story-image">
+          <img src="assets/noir-intimo.png" alt="Dettaglio intimo ed elegante in un ambiente riservato" width="880" height="668">
+        </div>
+        <div class="visual-story-copy">
+          <p class="eyebrow">Intimità consapevole</p>
+          <h2 id="visual-story-title">Il desiderio nasce<br><em>dalla fiducia.</em></h2>
+          <p>Un’atmosfera intima, elegante e rispettosa: ogni gesto è guidato dal consenso, dall’ascolto e dalla voglia di sentirsi davvero a proprio agio.</p>
         </div>
       </section>
 
