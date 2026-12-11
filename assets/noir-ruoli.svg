@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Ruoli</title>
+  <desc id="desc">Due maschere stilizzate rappresentano l'immaginario condiviso.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#211b21"/><stop offset="1" stop-color="#35262d"/></linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <path d="M87 248c0-99 55-164 138-164 39 0 70 15 95 45-23 31-35 70-35 119 0 42 9 75 27 101-76 20-156-16-225-101Z" fill="#171317" stroke="#d78f9e" stroke-width="3"/>
+  <path d="M553 248c0-99-55-164-138-164-39 0-70 15-95 45 23 31 35 70 35 119 0 42-9 75-27 101 76 20 156-16 225-101Z" fill="#171317" stroke="#d9b784" stroke-width="3"/>
+  <path d="M142 177c25-19 53-19 80 0m196 0c25-19 53-19 80 0" fill="none" stroke="#f3ece4" stroke-opacity=".7" stroke-width="7" stroke-linecap="round"/>
+  <path d="M210 260c31 20 62 20 93 0m27 0c31 20 62 20 93 0" fill="none" stroke="#d78f9e" stroke-width="3" stroke-linecap="round"/>
+</svg>

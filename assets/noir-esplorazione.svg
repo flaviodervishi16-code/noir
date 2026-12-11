@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Esplorazione</title>
+  <desc id="desc">Un occhio astratto circondato da raggi rappresenta curiosità e scoperta.</desc>
+  <defs>
+    <radialGradient id="bg"><stop stop-color="#3a2a31"/><stop offset="1" stop-color="#171317"/></radialGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <g fill="none" stroke="#d9b784" stroke-opacity=".24" stroke-width="2">
+    <path d="M320 25v75m0 200v75M120 200H45m550 0h-75M179 59l53 53m176 176 53 53M461 59l-53 53M236 288l-53 53"/>
+  </g>
+  <path d="M150 200c74-93 266-93 340 0-74 93-266 93-340 0Z" fill="#211b21" stroke="#d78f9e" stroke-width="3"/>
+  <circle cx="320" cy="200" r="66" fill="#171317" stroke="#d9b784" stroke-width="3"/>
+  <circle cx="320" cy="200" r="24" fill="#d78f9e"/>
+  <circle cx="308" cy="188" r="7" fill="#f3ece4"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 560" role="img" aria-labelledby="title desc">
+  <title id="title">Silhouette elegante NOIR</title>
+  <desc id="desc">Una silhouette astratta con linee rosa e oro su sfondo scuro.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2b2329"/>
+      <stop offset="1" stop-color="#171317"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f0d6a5"/>
+      <stop offset="1" stop-color="#b8824f"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M55 20h360a35 35 0 0 1 35 35v450a35 35 0 0 1-35 35H55a35 35 0 0 1-35-35V55A35 35 0 0 1 55 20Z"/>
+  <circle cx="235" cy="202" r="98" fill="none" stroke="#d78f9e" stroke-opacity=".28" stroke-width="2"/>
+  <circle cx="235" cy="202" r="128" fill="none" stroke="#d9b784" stroke-opacity=".14"/>
+  <path fill="#171317" stroke="url(#gold)" stroke-width="2" d="M160 176c12-76 138-76 150 0l-20 28c-5 65-27 107-55 123-29-16-51-58-56-123Z"/>
+  <path fill="none" stroke="#d78f9e" stroke-width="3" d="M171 181c31 22 95 22 128 0"/>
+  <path fill="none" stroke="#d9b784" stroke-width="2" d="M205 208c9-7 20-7 30 0m30 0c9-7 20-7 30 0"/>
+  <path fill="none" stroke="#d78f9e" stroke-width="2" d="M211 253c16 12 32 12 48 0"/>
+  <path fill="#211b21" stroke="#d9b784" stroke-opacity=".45" d="M120 466c11-106 55-151 115-151s104 45 115 151Z"/>
+  <path fill="none" stroke="#d9b784" stroke-width="2" d="M118 466h234"/>
+  <circle cx="235" cy="104" r="5" fill="#d9b784"/>
+</svg>
