@@ -163,8 +163,12 @@
       }
 
       .hero-art img {
-        width: min(100%, 470px);
-        filter: drop-shadow(0 28px 55px rgba(0, 0, 0, .38));
+        width: min(100%, 500px);
+        aspect-ratio: 737 / 505;
+        border: 1px solid rgba(217, 183, 132, .42);
+        object-fit: cover;
+        object-position: 58% center;
+        box-shadow: 0 28px 65px rgba(0, 0, 0, .48), 0 0 55px rgba(215, 143, 158, .12);
         animation: reveal-art 1s ease-out both;
       }
 
@@ -558,7 +562,7 @@
         }
         .hero::before { top: 10%; right: -55%; width: 115vw; }
         .hero-art { order: -1; }
-        .hero-art img { width: min(82vw, 390px); }
+        .hero-art img { width: min(90vw, 500px); }
         .principles-inner { grid-template-columns: 1fr; gap: 14px; padding-block: 22px; }
         .section { padding-block: 76px; }
         .section-heading { grid-template-columns: 1fr; gap: 18px; margin-bottom: 30px; }
@@ -638,8 +642,8 @@
           </div>
           <p class="hero-note">Esperienze dedicate esclusivamente ad adulti consenzienti.</p>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <img src="assets/noir-hero.svg" alt="" width="470" height="560">
+        <div class="hero-art">
+          <img src="assets/noir-profile.png" alt="Atmosfera privata e sensuale dello studio NOIR" width="737" height="505">
         </div>
       </section>
 
